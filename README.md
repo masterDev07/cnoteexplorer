@@ -182,8 +182,8 @@ Dibawah ini adalah arsitektur jaringan LAN yang manggambarkan CnoteExplorer bisa
 
 <p align="center">
   <img src="video_and_images/quiz_simulation.png" width="32%" alt="Gambar 4" />
-  <img src="video_and_images/words_search_game.png" width="32%" alt="Gambar 5" />
-  <img src="video_and_images/ascii_drawing.png" width="32%" alt="Gambar 6" />
+  <img src="video_and_images/word_path_game.png" width="32%" alt="Gambar 5" />
+  <img src="video_and_images/grid_type_quiz.png" width="32%" alt="Gambar 6" />
 </p>
 
 
