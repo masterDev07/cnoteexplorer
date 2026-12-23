@@ -169,6 +169,7 @@ Dibawah ini adalah arsitektur jaringan LAN yang manggambarkan CnoteExplorer bisa
 ## 🚀 Cara Jalankan
 
 *   you can install it with last release debian package . Find package deb of Cnote Explorer on release link (Install dengan paket debian di [link rilis](https://github.com/masterDev07/cnoteexplorer/releases/tag/cnoteexplorer)
+*   gunakan python versi 3.12.x
 *   install requirements librari aplikasinya
 *   pastikan jalur lokasi virtual environment Python pada venvPath di /opt/cnoteexplorer/hola.sh dengan benar
 *   jalankan cne di terminal cli (distribusi linux atau WSL Windows)
