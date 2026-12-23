@@ -6,12 +6,9 @@ jalur_sekarang = os.path.dirname(os.path.abspath(__file__))
 if jalur_sekarang not in sys.path:
     sys.path.insert(0, jalur_sekarang)
 
-
-
 from models.catatan_model import CatatanModel
 from controllers.editor_controller import EditorController,ProsesAI
 from config.db_init import *
-
 
 try:
     # 1. Impor modul biner hasil kompilasi
@@ -26,7 +23,7 @@ try:
         controller = EditorController(model, app)
         app.set_controller(controller)
         controller.proseslicense.check_saved_license()
-
+        app.segarkan_list_topik_dari_db()
 
         # Menjalankan event loop utama CustomTkinter
         app.mainloop()
